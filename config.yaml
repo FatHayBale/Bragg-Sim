@@ -1,0 +1,47 @@
+# Units: MeV, cm, rad, g/cm^3
+
+beam:
+  particle_energy_MeV: 150.0
+  energy_spread_percent: 1.0
+  n_particles: 100000
+  lateral_sigma_cm: 0.3
+  angular_sigma_rad: 0.0
+  mass_MeV: 938.272
+  charge: 1
+
+medium:
+  # Liquid water
+  density_g_cm3: 1.0
+  Z_over_A: 0.555
+  mean_excitation_eV: 75.0
+  radiation_length_cm: 36.08
+
+
+transport:
+  step_cm: 0.05
+  adaptive_step: true
+  max_energy_loss_fraction: 0.02
+  min_step_cm: 0.001
+  low_energy_cutoff_MeV: 1.0
+  straggling: true
+  scattering: true
+  highland_log_correction: false
+  nuclear_loss_per_cm: 0.0
+  max_steps: 200000
+
+grid:
+  z_max_cm: 25.0
+  dz_cm: 0.05
+  x_half_width_cm: 5.0
+  dx_cm: 0.05
+
+output:
+  directory: output
+  save_png: true
+  save_csv: true
+  show_plot: false
+  heatmap_cmap: inferno
+  heatmap_log_scale: false
+  normalize_curve: true
+
+random_seed: 42

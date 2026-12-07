@@ -3,6 +3,9 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# Output stuff
+output/
+
 # C extensions
 *.so
 
@@ -15,7 +18,7 @@ downloads/
 eggs/
 .eggs/
 lib/
-lib64/
+lib64/  
 parts/
 sdist/
 var/

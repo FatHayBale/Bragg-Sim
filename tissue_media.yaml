@@ -1,0 +1,42 @@
+# Water 150 MeV: ~16,3 cm 
+medium_water:
+  density_g_cm3: 1.0
+  Z_over_A: 0.555
+  mean_excitation_eV: 75.0
+  radiation_length_cm: 36.08
+
+# Fat Tissue 150 MeV: ~16,3 cm
+medium_adipose:
+  density_g_cm3: 0.95
+  Z_over_A: 0.5558
+  mean_excitation_eV: 64.8
+  radiation_length_cm: 43.4
+
+# Skeletal muscle 150 MeV: ~15,1 cm
+medium_muscle:
+  density_g_cm3: 1.05
+  Z_over_A: 0.5500
+  mean_excitation_eV: 74.6
+  radiation_length_cm: 35.1
+
+# Lungs deflated  150 MeV: ~15,2 cm
+medium_lung_deflated:
+  density_g_cm3: 1.05
+  Z_over_A: 0.5505
+  mean_excitation_eV: 75.2
+  radiation_length_cm: 34.8
+
+# Lungs inflated (ρ = 0,26) 150 MeV: ~61 cm
+# Required z_max_cm >= 65, else protons leave.
+medium_lung_inflated:
+  density_g_cm3: 0.26
+  Z_over_A: 0.5505
+  mean_excitation_eV: 75.2
+  radiation_length_cm: 140.6
+
+# Compact cortisal bone 150 MeV: ~9,3 cm
+medium_cortical_bone:
+  density_g_cm3: 1.92
+  Z_over_A: 0.5148
+  mean_excitation_eV: 112.0
+  radiation_length_cm: 14.1
