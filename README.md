@@ -73,7 +73,7 @@ Energy escaped box: 0.0 MeV
 Energy outside grid: 0.0 MeV
 Energy accounted for: 100.0000%
 ```
-
+<img width="2100" height="750" alt="bragg_peak" src="https://github.com/user-attachments/assets/0fb1ba66-8b85-4d53-884c-b8ad9b91d31f" />
 
 
 ## License
